@@ -1,0 +1,12 @@
+# Segredos: nunca versionar
+.env
+.env.*
+!.env.example
+
+# Build
+/bin/
+/dist/
+*.exe
+
+# Cobertura
+coverage.out
