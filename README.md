@@ -15,6 +15,17 @@ go install github.com/alexandre-silvaa/envcheck/cmd/envcheck@latest
 
 Ou baixe o binário da página de [releases](https://github.com/alexandre-silvaa/envcheck/releases).
 
+### Docker (sem instalar Go)
+
+```sh
+docker build -t envcheck https://github.com/alexandre-silvaa/envcheck.git
+docker run --rm -v "$PWD:/work" envcheck compare .env.example .env.prod
+```
+
+A imagem final tem cerca de 11 MB (só o binário estático). O diretório atual é
+montado em `/work`, então os caminhos são relativos à pasta do projeto.
+No Git Bash do Windows, prefixe o `docker run` com `MSYS_NO_PATHCONV=1`.
+
 ## Uso
 
 ```sh

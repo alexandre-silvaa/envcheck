@@ -1,0 +1,9 @@
+.git
+dist
+bin
+coverage.out
+
+# Segredos nunca entram no contexto de build
+.env
+.env.*
+!.env.example
