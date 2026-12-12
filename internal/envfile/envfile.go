@@ -37,7 +37,7 @@ func ParseFile(path string) (File, error) {
 	if err != nil {
 		return File{}, err
 	}
-	defer f.Close()
+	defer func() { _ = f.Close() }() // arquivo só de leitura: o erro de Close não importa
 
 	file, err := Parse(f)
 	if err != nil {

@@ -144,6 +144,7 @@ func execute(stdout, stderr io.Writer, refPath string, paths []string, o options
 
 func warnDuplicates(w io.Writer, path string, keys []string) {
 	for _, k := range keys {
-		fmt.Fprintf(w, "aviso: %s: chave duplicada %s (vale a última)\n", path, k)
+		// Aviso em stderr é best-effort: falhar ao escrevê-lo não deve abortar a comparação.
+		_, _ = fmt.Fprintf(w, "aviso: %s: chave duplicada %s (vale a última)\n", path, k)
 	}
 }
