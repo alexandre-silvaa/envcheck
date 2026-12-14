@@ -108,6 +108,23 @@ golangci-lint run
   `CompareValues` está ligado, e `report` os mascara a menos que `Reveal` esteja
   ligado. Testes com valores-sentinela garantem que nada vaza por padrão.
 
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://signpath.io), certificate by [SignPath Foundation](https://signpath.org).
+
+> **Status:** an application to the SignPath Foundation is pending. Until it is
+> approved, the Windows binaries in the releases are **not signed**. Verify them
+> with the published `checksums.txt`.
+
+- **Authors, reviewers and approvers:** [@alexandre-silvaa](https://github.com/alexandre-silvaa)
+- Release binaries are built from source by GitHub Actions
+  ([workflow](.github/workflows/release.yml)); once signing is enabled, every
+  release will require manual approval before it is signed.
+
+**Privacy policy:** This program will not transfer any information to other
+networked systems unless specifically requested by the user or the person
+installing or operating it.
+
 ## Licença
 
 MIT
